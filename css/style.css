@@ -1,0 +1,1794 @@
+
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    line-height: 1.7;
+    background-color: #fff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+/* =========================
+   HEADER AND NAVIGATION
+========================= */
+
+.header {
+    background-color: #fff;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    min-height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 700;
+    color: #123b65;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.logo span:last-child {
+    color: #19a5d1;
+}
+
+.logo-icon {
+    color: #fff;
+    background-color: #168bc0;
+    width: 35px;
+    height: 35px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.nav-menu a {
+    font-size: 13px;
+    font-weight: 500;
+    color: #333;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: #168bc0;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 27px;
+    cursor: pointer;
+    color: #123b65;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: #168bc0;
+    color: #fff;
+    border: 2px solid #168bc0;
+}
+
+.btn-primary:hover {
+    background-color: #116b96;
+    border-color: #116b96;
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    color: #168bc0;
+    border: 2px solid #168bc0;
+    background-color: transparent;
+}
+
+.btn-outline:hover {
+    background-color: #168bc0;
+    color: #fff;
+}
+
+.btn-white {
+    background-color: #fff;
+    color: #168bc0;
+}
+
+.btn-white:hover {
+    background-color: #eaf6fc;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    background-color: #eff8fc;
+    padding: 65px 0;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.hero-tag,
+.section-tag {
+    color: #168bc0;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.hero-text h1 {
+    color: #123b65;
+    font-size: 46px;
+    line-height: 1.3;
+    margin: 18px 0;
+}
+
+.hero-text h1 span {
+    color: #168bc0;
+}
+
+.hero-text p {
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+
+/* =========================
+   QUICK INFORMATION
+========================= */
+
+.quick-info {
+    padding: 35px 0;
+    background-color: #fff;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.info-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background-color: #f5f9fc;
+    border-radius: 8px;
+}
+
+.info-icon {
+    width: 48px;
+    height: 48px;
+    background-color: #dff3fc;
+    color: #168bc0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+
+.info-card h3 {
+    color: #123b65;
+    font-size: 15px;
+}
+
+.info-card p {
+    color: #666;
+    font-size: 12px;
+}
+
+
+/* =========================
+   COMMON SECTION
+========================= */
+
+.section {
+    padding: 75px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2,
+.about-content h2 {
+    font-size: 30px;
+    color: #123b65;
+    line-height: 1.4;
+    margin: 10px 0;
+}
+
+.section-heading p {
+    color: #777;
+    font-size: 14px;
+}
+
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.about-image img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.about-content p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.about-content .btn {
+    margin-top: 10px;
+}
+
+
+/* =========================
+   DEPARTMENT CARDS
+========================= */
+
+.departments-section {
+    background-color: #f5f9fc;
+}
+
+.department-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.department-card {
+    background-color: #fff;
+    padding: 28px 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.department-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.department-icon {
+    width: 65px;
+    height: 65px;
+    background-color: #e1f4fc;
+    color: #168bc0;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    margin: 0 auto 18px;
+}
+
+.department-card h3 {
+    color: #123b65;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.department-card p {
+    color: #777;
+    font-size: 13px;
+}
+
+.center-btn {
+    text-align: center;
+    margin-top: 35px;
+}
+
+
+/* =========================
+   WHY CHOOSE US
+========================= */
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.why-card {
+    padding: 30px 25px;
+    text-align: center;
+    border: 1px solid #e5edf2;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.why-card:hover {
+    border-color: #168bc0;
+    transform: translateY(-5px);
+}
+
+.why-icon {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.why-card h3 {
+    color: #123b65;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.why-card p {
+    font-size: 13px;
+    color: #777;
+}
+
+
+/* =========================
+   APPOINTMENT BANNER
+========================= */
+
+.appointment-banner {
+    background-color: #168bc0;
+    padding: 45px 0;
+}
+
+.appointment-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.appointment-content h2 {
+    color: #fff;
+    font-size: 27px;
+}
+
+.appointment-content p {
+    color: #eaf7fc;
+    font-size: 14px;
+}
+
+
+/* =========================
+   PAGE BANNER
+========================= */
+
+.page-banner {
+    background-color: #eaf6fc;
+    padding: 65px 0;
+    text-align: center;
+}
+
+.page-banner h1 {
+    color: #123b65;
+    font-size: 36px;
+}
+
+.page-banner p {
+    color: #168bc0;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+
+/* =========================
+   HISTORY SECTION
+========================= */
+
+.history-section {
+    background-color: #f5f9fc;
+}
+
+.history-content {
+    max-width: 900px;
+    text-align: center;
+}
+
+.history-content p {
+    color: #666;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+
+/* =========================
+   MISSION AND VISION
+========================= */
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.mission-card {
+    padding: 35px;
+    background-color: #f5f9fc;
+    border-radius: 12px;
+    border-left: 5px solid #168bc0;
+}
+
+.mission-icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.mission-card h2 {
+    color: #123b65;
+    margin-bottom: 12px;
+    font-size: 23px;
+}
+
+.mission-card p {
+    color: #666;
+    font-size: 14px;
+}
+
+
+/* =========================
+   FACILITIES
+========================= */
+
+.facilities-section {
+    background-color: #f5f9fc;
+}
+
+.facility-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.facility-card {
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+.facility-card:hover {
+    transform: translateY(-6px);
+}
+
+.facility-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.facility-info {
+    padding: 20px;
+}
+
+.facility-info h3 {
+    color: #123b65;
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+.facility-info p {
+    color: #777;
+    font-size: 13px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    background-color: #102f4d;
+    padding-top: 55px;
+    color: #fff;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.5fr;
+    gap: 35px;
+    padding-bottom: 40px;
+}
+
+.footer-logo {
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.footer-grid h3 {
+    font-size: 17px;
+    margin-bottom: 18px;
+}
+
+.footer-grid p,
+.footer-grid a:not(.logo) {
+    display: block;
+    color: #c6d5e2;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.footer-grid a:not(.logo):hover {
+    color: #48c4f1;
+}
+
+.footer-about p {
+    margin-top: 12px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    text-align: center;
+    padding: 18px;
+}
+
+.footer-bottom p {
+    color: #c6d5e2;
+    font-size: 12px;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 1000px) {
+
+    .nav-menu {
+        gap: 12px;
+    }
+
+    .nav-menu a {
+        font-size: 11px;
+    }
+
+    .hero-text h1 {
+        font-size: 36px;
+    }
+
+    .department-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 768px) {
+
+    .navbar {
+        min-height: 70px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background-color: #fff;
+        padding: 20px 5%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.08);
+    }
+
+    .nav-menu.show {
+        display: flex;
+    }
+
+    .nav-menu a {
+        font-size: 14px;
+        width: 100%;
+    }
+
+    .hero-content,
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-text h1 {
+        font-size: 34px;
+    }
+
+    .hero-image img {
+        height: 300px;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mission-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .facility-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .appointment-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .section {
+        padding: 55px 0;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .hero {
+        padding: 45px 0;
+    }
+
+    .hero-text h1 {
+        font-size: 29px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons .btn {
+        text-align: center;
+    }
+
+    .section-heading h2,
+    .about-content h2 {
+        font-size: 25px;
+    }
+
+    .department-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .page-banner h1 {
+        font-size: 28px;
+    }
+
+    .mission-card {
+        padding: 25px;
+    }
+
+}
+
+
+
+/* =========================
+   DEPARTMENTS PAGE
+========================= */
+
+.department-page-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.department-page-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #e6edf2;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+.department-page-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.department-page-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.department-page-content {
+    padding: 22px;
+}
+
+.department-number {
+    color: #168bc0;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.department-page-content h3 {
+    color: #123b65;
+    font-size: 20px;
+    margin: 8px 0;
+}
+
+.department-page-content p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.text-link {
+    color: #168bc0;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.text-link:hover {
+    color: #123b65;
+}
+
+
+/* =========================
+   DOCTORS PAGE
+========================= */
+
+.doctor-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.doctor-card {
+    background-color: #fff;
+    border: 1px solid #e6edf2;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+.doctor-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.doctor-image {
+    background-color: #eaf6fc;
+}
+
+.doctor-image img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    object-position: top center;
+}
+
+.doctor-info {
+    padding: 22px;
+}
+
+.doctor-department {
+    display: inline-block;
+    color: #168bc0;
+    background-color: #e5f5fc;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.doctor-info h3 {
+    color: #123b65;
+    font-size: 19px;
+    margin: 12px 0 5px;
+}
+
+.doctor-description {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.doctor-timing {
+    border-top: 1px solid #e6edf2;
+    padding-top: 12px;
+    margin-bottom: 18px;
+}
+
+.doctor-timing p {
+    color: #555;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.doctor-timing strong {
+    color: #123b65;
+}
+
+.doctor-btn {
+    display: block;
+    background-color: #168bc0;
+    color: #fff;
+    text-align: center;
+    padding: 11px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.doctor-btn:hover {
+    background-color: #116b96;
+}
+
+
+/* =========================
+   SERVICES PAGE
+========================= */
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.service-card {
+    background-color: #fff;
+    border: 1px solid #e6edf2;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.service-image img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.service-info {
+    padding: 22px;
+}
+
+.service-icon {
+    width: 55px;
+    height: 55px;
+    background-color: #e5f5fc;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    margin-top: -48px;
+    margin-bottom: 15px;
+    position: relative;
+    border: 4px solid #fff;
+}
+
+.service-info h3 {
+    color: #123b65;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.service-info p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+
+
+/* =========================
+   DAY 2 RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 1000px) {
+
+    .department-page-grid,
+    .doctor-grid,
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .department-page-grid,
+    .doctor-grid,
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .department-page-grid,
+    .doctor-grid,
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .doctor-image img {
+        height: 280px;
+    }
+
+    .department-page-card img,
+    .service-image img {
+        height: 220px;
+    }
+
+}
+
+
+
+/* =========================
+   APPOINTMENT PAGE
+========================= */
+
+.appointment-section {
+    background-color: #f5f9fc;
+}
+
+.appointment-grid {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 50px;
+    align-items: start;
+}
+
+.appointment-info h2 {
+    color: #123b65;
+    font-size: 32px;
+    line-height: 1.4;
+    margin: 15px 0;
+}
+
+.appointment-info > p {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.appointment-feature {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.appointment-feature-icon {
+    width: 55px;
+    height: 55px;
+    min-width: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e1f4fc;
+    border-radius: 10px;
+    font-size: 25px;
+}
+
+.appointment-feature h3 {
+    color: #123b65;
+    font-size: 16px;
+}
+
+.appointment-feature p {
+    color: #777;
+    font-size: 12px;
+}
+
+.appointment-contact {
+    padding: 22px;
+    background-color: #e6f5fc;
+    border-left: 4px solid #168bc0;
+    border-radius: 8px;
+    margin-top: 30px;
+}
+
+.appointment-contact h3 {
+    color: #123b65;
+    margin-bottom: 10px;
+}
+
+.appointment-contact p {
+    color: #555;
+    font-size: 13px;
+}
+
+
+/* APPOINTMENT FORM */
+
+.appointment-form-card,
+.contact-form-card {
+    background-color: #fff;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
+}
+
+.appointment-form-card h2,
+.contact-form-card h2 {
+    color: #123b65;
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.form-subtitle {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    color: #123b65;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #d9e1e7;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    color: #333;
+    background-color: #fff;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #168bc0;
+    box-shadow: 0 0 0 3px rgba(22, 139, 192, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group input.invalid,
+.form-group select.invalid,
+.form-group textarea.invalid {
+    border-color: #dc3545;
+}
+
+.form-group input.valid,
+.form-group select.valid,
+.form-group textarea.valid {
+    border-color: #198754;
+}
+
+.error-message {
+    display: block;
+    color: #dc3545;
+    font-size: 11px;
+    margin-top: 5px;
+    min-height: 0;
+}
+
+.form-submit {
+    width: 100%;
+    border: none;
+    font-family: inherit;
+}
+
+.success-message {
+    background-color: #e7f7ed;
+    color: #176b37;
+    border: 1px solid #a7dfb9;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 6px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.success-message[hidden] {
+    display: none;
+}
+
+.demo-notice {
+    color: #888;
+    font-size: 11px;
+    margin-top: 18px;
+    text-align: center;
+}
+
+
+/* =========================
+   CONTACT PAGE
+========================= */
+
+.contact-info-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.contact-info-card {
+    padding: 28px 15px;
+    background-color: #f5f9fc;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid #e6edf2;
+    transition: 0.3s;
+}
+
+.contact-info-card:hover {
+    transform: translateY(-5px);
+    border-color: #168bc0;
+}
+
+.contact-icon {
+    width: 55px;
+    height: 55px;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #dff3fc;
+    border-radius: 50%;
+    font-size: 24px;
+}
+
+.contact-info-card h3 {
+    color: #123b65;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.contact-info-card p {
+    color: #777;
+    font-size: 12px;
+}
+
+
+/* CONTACT FORM AND MAP */
+
+.contact-section {
+    background-color: #f5f9fc;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: start;
+}
+
+.contact-form-card {
+    width: 100%;
+}
+
+.map-card {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
+}
+
+.map-card h2 {
+    color: #123b65;
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.map-card > p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.map-placeholder {
+    height: 310px;
+    background-color: #e4edf1;
+    background-image:
+        linear-gradient(45deg, #d5e4e9 25%, transparent 25%),
+        linear-gradient(-45deg, #d5e4e9 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #d5e4e9 75%),
+        linear-gradient(-45deg, transparent 75%, #d5e4e9 75%);
+    background-size: 40px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.map-content {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.map-pin {
+    font-size: 35px;
+    margin-bottom: 8px;
+}
+
+.map-content h3 {
+    color: #123b65;
+    font-size: 16px;
+}
+
+.map-content p {
+    color: #777;
+    font-size: 12px;
+}
+
+.map-content span {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 5px 10px;
+    background-color: #e1f4fc;
+    color: #168bc0;
+    border-radius: 15px;
+    font-size: 10px;
+}
+
+.map-contact {
+    margin-top: 25px;
+}
+
+.map-contact h3 {
+    color: #123b65;
+    font-size: 17px;
+}
+
+.map-contact p {
+    color: #777;
+    font-size: 13px;
+    margin: 8px 0 15px;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 1000px) {
+
+    .contact-info-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .appointment-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .appointment-info h2 {
+        font-size: 27px;
+    }
+
+    .appointment-form-card,
+    .contact-form-card {
+        padding: 25px;
+    }
+
+    .map-card {
+        padding: 22px;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .contact-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .appointment-form-card,
+    .contact-form-card {
+        padding: 20px;
+    }
+
+    .appointment-info h2 {
+        font-size: 24px;
+    }
+
+    .map-placeholder {
+        height: 250px;
+    }
+
+}
+
+
+
+
+/* =====================================
+   DAY 4 - FINAL WEBSITE IMPROVEMENTS
+===================================== */
+
+
+/* 1. GLOBAL SETTINGS */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* 2. IMPROVED HEADER */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #ffffff;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.07);
+}
+
+.navbar {
+    min-height: 75px;
+}
+
+.nav-menu a {
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: #168bc0;
+}
+
+
+/* 3. BUTTON IMPROVEMENTS */
+
+.btn,
+.doctor-btn,
+.text-link {
+    transition: all 0.3s ease;
+}
+
+.btn:hover,
+.doctor-btn:hover {
+    transform: translateY(-2px);
+}
+
+button {
+    cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid rgba(22, 139, 192, 0.35);
+    outline-offset: 3px;
+}
+
+
+/* 4. CARD IMPROVEMENTS */
+
+.department-page-card,
+.doctor-card,
+.service-card,
+.contact-info-card {
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.department-page-card:hover,
+.doctor-card:hover,
+.service-card:hover {
+    transform: translateY(-6px);
+}
+
+
+/* 5. PAGE BANNER */
+
+.page-banner {
+    padding: 75px 20px;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #e5f5fc,
+        #f5f9fc
+    );
+}
+
+.page-banner h1 {
+    color: #123b65;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.page-banner p {
+    color: #168bc0;
+    font-size: 14px;
+}
+
+
+/* 6. SECTION HEADING */
+
+.section-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 45px;
+}
+
+.section-heading h2 {
+    color: #123b65;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: #777;
+    line-height: 1.8;
+}
+
+
+/* 7. FOOTER IMPROVEMENTS */
+
+.footer {
+    background-color: #102e4e;
+    color: #ffffff;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    padding-top: 55px;
+    padding-bottom: 40px;
+}
+
+.footer-grid h3 {
+    margin-bottom: 18px;
+}
+
+.footer-grid a:not(.logo) {
+    display: block;
+    color: #d0dce8;
+    margin-bottom: 12px;
+    font-size: 13px;
+}
+
+.footer-grid a:hover {
+    color: #58c5f2;
+}
+
+.footer-grid p {
+    color: #d0dce8;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 20px;
+    text-align: center;
+}
+
+
+/* 8. BACK TO TOP BUTTON */
+
+.back-to-top {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background-color: #168bc0;
+    color: white;
+    font-size: 23px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: 0.3s;
+    z-index: 999;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.back-to-top:hover {
+    background-color: #123b65;
+}
+
+
+/* 9. MOBILE NAVIGATION */
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    color: #123b65;
+    font-size: 27px;
+}
+
+
+/* 10. TABLET RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .navbar {
+        gap: 15px;
+    }
+
+    .nav-menu {
+        gap: 12px;
+    }
+
+    .nav-menu a {
+        font-size: 12px;
+    }
+
+}
+
+
+/* 11. MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        position: relative;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #ffffff;
+        padding: 15px 20px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .nav-menu.show {
+        display: flex;
+    }
+
+    .nav-menu a {
+        padding: 12px;
+        border-bottom: 1px solid #eeeeee;
+        font-size: 14px;
+    }
+
+    .page-banner {
+        padding: 55px 15px;
+    }
+
+    .page-banner h1 {
+        font-size: 27px;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .back-to-top {
+        right: 15px;
+        bottom: 15px;
+    }
+
+}
+
+
+/* 12. SMALL MOBILE DEVICES */
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .page-banner h1 {
+        font-size: 23px;
+    }
+
+    .section {
+        padding-top: 45px;
+        padding-bottom: 45px;
+    }
+
+    .section-heading h2 {
+        font-size: 23px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-bottom p {
+        font-size: 11px;
+    }
+
+}
+
+
+/* 13. REDUCE ANIMATIONS FOR ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+
+}

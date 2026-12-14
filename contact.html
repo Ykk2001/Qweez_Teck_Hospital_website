@@ -1,0 +1,369 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | HealthCare Hospital</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">✚</span>
+                HealthCare<span>+</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="departments.html">Departments</a>
+                <a href="doctors.html">Doctors</a>
+                <a href="services.html">Services</a>
+                <a href="appointment.html">Appointment</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- PAGE BANNER -->
+    <section class="page-banner">
+
+        <div class="container">
+
+            <h1>Contact Us</h1>
+
+            <p>Home / Contact</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT INFORMATION -->
+    <section class="section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span class="section-tag">GET IN TOUCH</span>
+
+                <h2>We Are Here To Help You</h2>
+
+                <p>
+                    Contact our hospital for general enquiries
+                    and healthcare information.
+                </p>
+
+            </div>
+
+
+            <div class="contact-info-grid">
+
+
+                <!-- ADDRESS -->
+                <div class="contact-info-card">
+
+                    <div class="contact-icon">📍</div>
+
+                    <h3>Our Address</h3>
+
+                    <p>
+                        HealthCare Hospital,<br>
+                        Pune, Maharashtra, India.
+                    </p>
+
+                </div>
+
+
+                <!-- PHONE -->
+                <div class="contact-info-card">
+
+                    <div class="contact-icon">☎</div>
+
+                    <h3>Phone Number</h3>
+
+                    <p>+91 98765 43210</p>
+
+                </div>
+
+
+                <!-- EMAIL -->
+                <div class="contact-info-card">
+
+                    <div class="contact-icon">✉</div>
+
+                    <h3>Email Address</h3>
+
+                    <p>info@healthcare.com</p>
+
+                </div>
+
+
+                <!-- WORKING HOURS -->
+                <div class="contact-info-card">
+
+                    <div class="contact-icon">⏰</div>
+
+                    <h3>Opening Hours</h3>
+
+                    <p>
+                        Monday - Sunday<br>
+                        Open 24 Hours
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT FORM AND MAP -->
+    <section class="section contact-section">
+
+        <div class="container contact-grid">
+
+
+            <!-- CONTACT FORM -->
+            <div class="contact-form-card">
+
+                <span class="section-tag">SEND US A MESSAGE</span>
+
+                <h2>Get In Touch With Us</h2>
+
+                <p class="form-subtitle">
+                    Fill out the form and send us your enquiry.
+                </p>
+
+
+                <form id="contactForm" novalidate>
+
+                    <!-- NAME -->
+                    <div class="form-group">
+
+                        <label for="contactName">Your Name *</label>
+
+                        <input
+                            type="text"
+                            id="contactName"
+                            name="contactName"
+                            placeholder="Enter your name"
+                            autocomplete="name"
+                            required
+                        >
+
+                        <small class="error-message" id="contactNameError"></small>
+
+                    </div>
+
+
+                    <!-- EMAIL -->
+                    <div class="form-group">
+
+                        <label for="contactEmail">Email Address *</label>
+
+                        <input
+                            type="email"
+                            id="contactEmail"
+                            name="contactEmail"
+                            placeholder="Enter your email"
+                            autocomplete="email"
+                            required
+                        >
+
+                        <small class="error-message" id="contactEmailError"></small>
+
+                    </div>
+
+
+                    <!-- SUBJECT -->
+                    <div class="form-group">
+
+                        <label for="subject">Subject *</label>
+
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            placeholder="Enter subject"
+                            required
+                        >
+
+                        <small class="error-message" id="subjectError"></small>
+
+                    </div>
+
+
+                    <!-- MESSAGE -->
+                    <div class="form-group">
+
+                        <label for="contactMessage">Your Message *</label>
+
+                        <textarea
+                            id="contactMessage"
+                            name="contactMessage"
+                            rows="5"
+                            placeholder="Write your message..."
+                            required
+                        ></textarea>
+
+                        <small class="error-message" id="contactMessageError"></small>
+
+                    </div>
+
+
+                    <!-- SUBMIT -->
+                    <button type="submit" class="btn btn-primary form-submit">
+                        Send Message
+                    </button>
+
+
+                    <!-- SUCCESS MESSAGE -->
+                    <div
+                        id="contactSuccess"
+                        class="success-message"
+                        role="status"
+                        aria-live="polite"
+                        hidden
+                    ></div>
+
+                </form>
+
+                <p class="demo-notice">
+                    This is a demonstration contact form.
+                    Your information is not stored or sent.
+                </p>
+
+            </div>
+
+
+            <!-- MAP PLACEHOLDER -->
+            <div class="map-card">
+
+                <h2>Find Our Hospital</h2>
+
+                <p>Location: Pune, Maharashtra, India</p>
+
+                <div class="map-placeholder">
+
+                    <div class="map-content">
+
+                        <div class="map-pin">📍</div>
+
+                        <h3>HealthCare Hospital</h3>
+
+                        <p>Pune, Maharashtra</p>
+
+                        <span>Map Placeholder</span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="map-contact">
+
+                    <h3>Emergency Assistance</h3>
+
+                    <p>
+                        For emergency assistance,
+                        contact our hospital directly.
+                    </p>
+
+                    <a href="tel:+919876543210" class="btn btn-primary">
+                        Call Hospital
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-about">
+
+                <a href="index.html" class="logo footer-logo">
+                    <span class="logo-icon">✚</span>
+                    HealthCare<span>+</span>
+                </a>
+
+                <p>
+                    Providing trusted healthcare services with
+                    compassion, care and commitment.
+                </p>
+
+            </div>
+
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="departments.html">Departments</a>
+                <a href="doctors.html">Doctors</a>
+            </div>
+
+
+            <div>
+                <h3>Our Services</h3>
+                <a href="services.html">Emergency Care</a>
+                <a href="services.html">Laboratory</a>
+                <a href="services.html">Pharmacy</a>
+                <a href="services.html">Health Check-up</a>
+            </div>
+
+
+            <div>
+                <h3>Contact Information</h3>
+                <p>Address: Pune, Maharashtra, India</p>
+                <p>Phone: +91 98765 43210</p>
+                <p>Email: info@healthcare.com</p>
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+            <p>© 2026 HealthCare Hospital. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

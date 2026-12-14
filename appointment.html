@@ -1,0 +1,346 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book Appointment | HealthCare Hospital</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">✚</span>
+                HealthCare<span>+</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="departments.html">Departments</a>
+                <a href="doctors.html">Doctors</a>
+                <a href="services.html">Services</a>
+                <a href="appointment.html" class="active">Appointment</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- PAGE BANNER -->
+    <section class="page-banner">
+
+        <div class="container">
+
+            <h1>Book An Appointment</h1>
+
+            <p>Home / Appointment</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- APPOINTMENT SECTION -->
+    <section class="section appointment-section">
+
+        <div class="container appointment-grid">
+
+            <!-- LEFT INFORMATION -->
+            <div class="appointment-info">
+
+                <span class="section-tag">BOOK YOUR VISIT</span>
+
+                <h2>Schedule Your Medical Appointment</h2>
+
+                <p>
+                    Take the first step towards better health.
+                    Fill out the appointment form and choose
+                    your preferred medical department.
+                </p>
+
+                <div class="appointment-feature">
+
+                    <div class="appointment-feature-icon">👨‍⚕️</div>
+
+                    <div>
+                        <h3>Experienced Doctors</h3>
+                        <p>Consult with qualified medical professionals.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="appointment-feature">
+
+                    <div class="appointment-feature-icon">🏥</div>
+
+                    <div>
+                        <h3>Quality Healthcare</h3>
+                        <p>Patient-focused medical facilities and services.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="appointment-feature">
+
+                    <div class="appointment-feature-icon">⏰</div>
+
+                    <div>
+                        <h3>Flexible Timings</h3>
+                        <p>Choose your preferred appointment date.</p>
+                    </div>
+
+                </div>
+
+                <div class="appointment-contact">
+                    <h3>Need Help?</h3>
+                    <p>Call us: +91 98765 43210</p>
+                    <p>Email: info@healthcare.com</p>
+                </div>
+
+            </div>
+
+
+            <!-- APPOINTMENT FORM -->
+            <div class="appointment-form-card">
+
+                <h2>Appointment Request Form</h2>
+
+                <p class="form-subtitle">
+                    Please fill in the details below.
+                </p>
+
+
+                <form id="appointmentForm" novalidate>
+
+                    <!-- PATIENT NAME -->
+                    <div class="form-group">
+
+                        <label for="patientName">Patient Name *</label>
+
+                        <input
+                            type="text"
+                            id="patientName"
+                            name="patientName"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required
+                        >
+
+                        <small class="error-message" id="nameError"></small>
+
+                    </div>
+
+
+                    <!-- PHONE NUMBER -->
+                    <div class="form-group">
+
+                        <label for="phone">Phone Number *</label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="Enter 10-digit phone number"
+                            maxlength="10"
+                            inputmode="numeric"
+                            autocomplete="tel"
+                            required
+                        >
+
+                        <small class="error-message" id="phoneError"></small>
+
+                    </div>
+
+
+                    <!-- EMAIL -->
+                    <div class="form-group">
+
+                        <label for="email">Email Address *</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email address"
+                            autocomplete="email"
+                            required
+                        >
+
+                        <small class="error-message" id="emailError"></small>
+
+                    </div>
+
+
+                    <!-- DEPARTMENT -->
+                    <div class="form-group">
+
+                        <label for="department">Select Department *</label>
+
+                        <select
+                            id="department"
+                            name="department"
+                            required
+                        >
+
+                            <option value="">-- Select Department --</option>
+
+                            <option value="Cardiology">Cardiology</option>
+
+                            <option value="Orthopaedics">Orthopaedics</option>
+
+                            <option value="Paediatrics">Paediatrics</option>
+
+                            <option value="Neurology">Neurology</option>
+
+                            <option value="Dermatology">Dermatology</option>
+
+                        </select>
+
+                        <small class="error-message" id="departmentError"></small>
+
+                    </div>
+
+
+                    <!-- PREFERRED DATE -->
+                    <div class="form-group">
+
+                        <label for="preferredDate">Preferred Date *</label>
+
+                        <input
+                            type="date"
+                            id="preferredDate"
+                            name="preferredDate"
+                            required
+                        >
+
+                        <small class="error-message" id="dateError"></small>
+
+                    </div>
+
+
+                    <!-- MESSAGE -->
+                    <div class="form-group">
+
+                        <label for="message">Message</label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="4"
+                            placeholder="Enter your message (optional)"
+                        ></textarea>
+
+                    </div>
+
+
+                    <!-- SUBMIT BUTTON -->
+                    <button type="submit" class="btn btn-primary form-submit">
+
+                        Submit Appointment Request
+
+                    </button>
+
+
+                    <!-- SUCCESS MESSAGE -->
+                    <div
+                        id="appointmentSuccess"
+                        class="success-message"
+                        role="status"
+                        aria-live="polite"
+                        hidden
+                    ></div>
+
+                </form>
+
+                <p class="demo-notice">
+                    Note: This is a demonstration form.
+                    No patient information is stored or transmitted.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-about">
+
+                <a href="index.html" class="logo footer-logo">
+                    <span class="logo-icon">✚</span>
+                    HealthCare<span>+</span>
+                </a>
+
+                <p>
+                    Providing trusted healthcare services with
+                    compassion, care and commitment.
+                </p>
+
+            </div>
+
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="departments.html">Departments</a>
+                <a href="doctors.html">Doctors</a>
+            </div>
+
+
+            <div>
+                <h3>Our Services</h3>
+                <a href="services.html">Emergency Care</a>
+                <a href="services.html">Laboratory</a>
+                <a href="services.html">Pharmacy</a>
+                <a href="services.html">Health Check-up</a>
+            </div>
+
+
+            <div>
+                <h3>Contact Information</h3>
+                <p>Address: Pune, Maharashtra, India</p>
+                <p>Phone: +91 98765 43210</p>
+                <p>Email: info@healthcare.com</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 HealthCare Hospital. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
